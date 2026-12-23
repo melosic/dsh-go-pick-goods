@@ -6,7 +6,7 @@ set -e
 
 DSH_HOME="${DSH_HOME:-$HOME/.dsh}"
 HERE=$(cd "$(dirname "$0")" && pwd)
-PLUGIN_DIR="$DSH_HOME/dsh-go/plugins/local-pick-goods"
+PLUGIN_DIR="$DSH_HOME/dsh-go/plugins/dsh-go-pick-goods"
 LEGACY_SKILL_DIR="$DSH_HOME/skills/pick-goods"
 
 echo "→ DSH_HOME = $DSH_HOME"

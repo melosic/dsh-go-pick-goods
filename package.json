@@ -1,8 +1,7 @@
 {
-  "name": "local-pick-goods",
-  "version": "0.3.1",
-  "private": true,
-  "description": "dsh-go 选品参谋：把「怎么挑商品」固化成胶囊 + 原生面板，pick-goods 技能随插件加载",
+  "name": "dsh-go-pick-goods",
+  "version": "0.3.2",
+  "description": "在购物 App 里查参数、问客服、比同规格、算到手价，推荐有据可查",
   "type": "module",
   "main": "lib/index.js",
   "scripts": {

@@ -26,7 +26,7 @@
 | 组成 | 作用 |
 | --- | --- |
 | **技能**（`pick-goods`） | 真正起作用的部分。把四层信息漏斗、六张品类核验表、标准号事实卡、客服话术固化给 AI，让它在你说「帮我挑个 X」时按同一套流程走。 |
-| **插件**（`local-pick-goods`） | 让它顺手。把方法论做成手机上能翻能点的原生面板，点一下就变成一段发给 AI 的请求；**技能由插件在加载时注册**，插件停用后技能一起消失。 |
+| **插件**（`dsh-go-pick-goods`） | 让它顺手。把方法论做成手机上能翻能点的原生面板，点一下就变成一段发给 AI 的请求；**技能由插件在加载时注册**，插件停用后技能一起消失。 |
 
 技能和面板都在插件里：装上插件就有技能和三个面板，关掉插件则两者一起停用，不会出现「面板没了但 AI 还在按流程走」。
 
@@ -51,7 +51,7 @@ cd dsh-go-pick-goods
 sh install.sh
 ```
 
-脚本会做三件事：把插件复制到 `$DSH_HOME/dsh-go/plugins/local-pick-goods`、清掉旧版单独安装的技能副本、把插件注册进当前 profile。
+脚本会做三件事：把插件复制到 `$DSH_HOME/dsh-go/plugins/dsh-go-pick-goods`、清掉旧版单独安装的技能副本、把插件注册进当前 profile。
 
 ### 装完之后
 
@@ -172,7 +172,7 @@ AI 的动作大致是：
 ## 常见问题
 
 **面板没出现？**
-先确认引擎已重启，再检查 `$DSH_HOME/dsh-go/plugins/local-pick-goods` 目录是否完整（`package.json`、`cordis.patch.yml`、`lib/index.js` 三件套）。
+先确认引擎已重启，再检查 `$DSH_HOME/dsh-go/plugins/dsh-go-pick-goods` 目录是否完整（`package.json`、`cordis.patch.yml`、`lib/index.js` 三件套）。
 
 **点了按钮，输入框里有文字但没发出去？**
 这是设计如此。所有按钮只做插入，不会替你发送——请求里的商品名、平台、品类都可以先改。
